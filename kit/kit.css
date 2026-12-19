@@ -300,10 +300,17 @@ select.input option { background: #1b1b1b; color: var(--text); }
 .present-entry { flex-direction: row; align-items: center; gap: 14px; text-align: left; cursor: pointer; font: inherit; color: inherit; }
 .present-entry > span:nth-child(2) { display: grid; gap: 4px; flex: 1; }
 .present-entry__txt { font-size: 14px; color: rgba(255, 255, 255, 0.75); }
+.present-line { align-self: center; display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(10, 8, 12, 0.5); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); color: rgba(255, 255, 255, 0.8); font-size: 13px; cursor: pointer; transition: transform 0.3s var(--spring); }
+.present-line b { color: #fff; font-weight: 600; }
+.present-line:active { transform: scale(0.97); }
 .present-chip { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; background: rgba(var(--glass), 0.7); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--line); font-size: 13px; }
 .present-chip__txt { flex: 1; }
 .present-chip.is-on { border-color: rgba(0, 224, 255, 0.55); }
 .present-chip.is-on .tv { color: var(--cyan); }
+
+/* ---- Presentation Mode: small UI type scales with the big screen ----------------------------------- */
+body.is-present .eyebrow { font-size: max(14px, 1.9vmin); }
+body.is-present .label { font-size: max(13px, 1.6vmin); }
 
 /* ---- avatars: film renders shown as circles everywhere -------------------------------------------- */
 img[src*="/img/avatars/"] { border-radius: 50%; object-fit: cover; aspect-ratio: 1; }
