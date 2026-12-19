@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.0 · 2026-12-19
+- TV stage joins the kit: `stage.js` + `stage.css` (camera cuts, lights, live reactions, moments of the night), byte-identical
+  to what every game carried. The phone reaction bar now uses glass + the UI font.
+- Games import it from `/kit/stage.js` and link `/kit/stage.css`.
+
 ## 2.0.0 · 2026-12-19
 - First kit, extracted from the copy every game carried. New v2 look: Inter Tight for UI text and buttons, pixel font only
   for codes/timers/points, dark frosted glass cards, pink gradient buttons with glow, light sweep and spring tap,

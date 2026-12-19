@@ -10,6 +10,7 @@ Kink Rank, SIN & SPEED, PARADICE). One set of building blocks, seven looks: ever
 | `kit.css` | Brand tokens, fonts, glass cards, buttons, inputs, HUD, lobby (code + QR, players, steps, character select), player picker, results, champion + awards, toast, motion. |
 | `kit.js` | ES module helpers: `h`, `toast`, `confetti`, `qrSvg`, `keepAwake`, `toggleFullscreen`. |
 | `fx.js`, `fx.css` | Sin Radio, sound effects, haptics, scratch + swipe gestures. Games add their own sounds with `Fx.register({ sounds, patterns })`. Phones show a glass radio pill, the big screen keeps the boombox. |
+| `stage.js`, `stage.css` | TV as a stage (Presentation Mode): camera cuts, lights, live emoji reactions, moments of the night; phone reaction bar. |
 | `qrcode.js` | qrcode-generator (MIT). |
 | `fonts/` | Press Start 2P (pixel), Audiowide (display), Inter Tight (UI). All SIL Open Font License. |
 
@@ -44,6 +45,7 @@ The game loads it like this:
 ```html
 <link rel="stylesheet" href="/kit/kit.css?v=BUILD">
 <link rel="stylesheet" href="/kit/fx.css?v=BUILD">
+<link rel="stylesheet" href="/kit/stage.css?v=BUILD">
 <link rel="stylesheet" href="/style.css?v=BUILD">   <!-- skin + the game's own screens, after the kit -->
 <script src="/kit/qrcode.js?v=BUILD"></script>
 <script src="/app.js?v=BUILD" type="module"></script> <!-- import * as Fx from "/kit/fx.js?v=BUILD" -->
