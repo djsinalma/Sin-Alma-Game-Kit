@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.0 · 2026-12-27
+- `backdrop.js`: the start photo answers the pointer and taps (depth, light, water, crowd, curtains, particles). A game
+  imports it, describes its photo in `public/scene.js` and ships a `-map.webp` per photo (`scripts/backdrop-maps.py`).
+  No WebGL, a slow device: the still photo stays. Reduced motion: no parallax, no flashes.
+- New sound `drip`.
+
 ## 2.2.0 · 2026-12-27
 - Pink buttons (`.btn`) use the pixel font in capitals, like the room code. Ghost buttons keep the UI font.
 - A game that recolours `.btn` (not pink) sets its own font back in its `style.css`.
