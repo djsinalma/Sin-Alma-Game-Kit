@@ -9,6 +9,7 @@ Kink Rank, SIN & SPEED, PARADICE). One set of building blocks, seven looks: ever
 | --- | --- |
 | `kit.css` | Brand tokens, fonts, glass cards, buttons, inputs, HUD, lobby (code + QR, players, steps, character select), player picker, results, champion + awards, toast, motion. |
 | `kit.js` | ES module helpers: `h`, `toast`, `confetti`, `qrSvg`, `keepAwake`, `toggleFullscreen`. |
+| `backdrop.js` | Living start photo: depth, light at the pointer, water, people, curtains, sparks. Each game describes its photo in `public/scene.js`; the maps come from `scripts/backdrop-maps.py`. |
 | `fx.js`, `fx.css` | Sin Radio, sound effects, haptics, scratch + swipe gestures. Games add their own sounds with `Fx.register({ sounds, patterns })`. Phones show a glass radio pill, the big screen keeps the boombox. |
 | `stage.js`, `stage.css` | TV as a stage (Presentation Mode): camera cuts, lights, live emoji reactions, moments of the night; phone reaction bar. |
 | `qrcode.js` | qrcode-generator (MIT). |
