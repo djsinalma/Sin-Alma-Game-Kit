@@ -28,7 +28,7 @@ Set in the game's own `style.css`:
 ```
 
 Plus its photo backgrounds and their animation, the logo, all texts and award names, and its own game screens
-(cards, dice, cars, the test). Buttons stay brand pink in every game.
+(cards, dice, cars, the test). Buttons stay brand pink with the pixel font in every game (ghost buttons use the UI font).
 
 ## How a game gets the kit
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0 · 2026-12-27
+- Pink buttons (`.btn`) use the pixel font in capitals, like the room code. Ghost buttons keep the UI font.
+- A game that recolours `.btn` (not pink) sets its own font back in its `style.css`.
+
 ## 2.1.0 · 2026-12-19
 - TV stage joins the kit: `stage.js` + `stage.css` (camera cuts, lights, live reactions, moments of the night), byte-identical
   to what every game carried. The phone reaction bar now uses glass + the UI font.
